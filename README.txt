@@ -1,3 +1,6 @@
+!!! ÖNEMLİ!!! 
+Content klasörünü drive link'inden indirip klasöre ekleyiniz.
+
 🧱 UE_CryptRaider
 
 Bu proje, Ben Tristem’in Udemy’deki Unreal Engine 5 C++ kursunun bir parçası olarak geliştirilmiştir.
