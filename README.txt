@@ -1,5 +1,6 @@
-!!! ÖNEMLİ!!! 
+!!! ÖNEMLİ !!! 
 Content klasörünü drive link'inden indirip klasöre ekleyiniz.
+Link: https://drive.google.com/file/d/1hy4FDapxp4OIK40sN1yOJsy3JuW4Mq5O/view?usp=drive_link
 
 🧱 UE_CryptRaider
 
